@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Dipeeka Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+    <style>
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Scroll offset fix */
+        section {
+            scroll-margin-top: 80px;
+        }
+
+        /* HERO */
+        #home {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            color: white;
+        }
+
+        /* Typing cursor */
+        #typing {
+            border-right: 2px solid white;
+            padding-right: 5px;
+        }
+
+        /* Navbar active */
+        .nav-link.active {
+            font-weight: bold;
+            color: #0d6efd !important;
+        }
+
+        /* Card hover */
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        #topBtn {
+            display: none;
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            border: none;
+            outline: none;
+            background: #0d6efd;
+            color: white;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            font-size: 22px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        #topBtn:hover {
+            background: #084298;
+            transform: translateY(-3px);
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            width: 55px;
+            height: 55px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            font-size: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            z-index: 999;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1ebe5d;
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Back To Top Button */
+        #topBtn {
+            display: none;
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            width: 55px;
+            height: 55px;
+            border: none;
+            border-radius: 50%;
+            background: #0d6efd;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+
+        #topBtn:hover {
+            background: #084298;
+            transform: scale(1.1);
+        }
+
+        <style>.transition-all {
+            transition: all 0.3s ease-in-out;
+        }
+
+        .hover-up {
+            transition: all 0.3s ease-in-out;
+        }
+
+        .hover-up:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.12) !important;
+        }
+
+        .hover-glow:hover {
+            box-shadow: 0 0 12px rgba(13, 110, 253, 0.5) !important;
+        }
+
+
+        /* ICON SYSTEM */
+        .edu-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .icon-blue {
+            background: rgba(13, 110, 253, 0.12);
+            color: #0d6efd;
+        }
+
+        /* MARK BOX */
+        .marks-box {
+            margin: 15px 0;
+            padding: 14px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, rgba(13, 110, 253, 0.10), #fff);
+            border: 1px solid #f1f1f1;
+            max-width: 200px;
+            text-align: center;
+        }
+
+        .marks-box span {
+            font-size: 12px;
+            color: #6c757d;
+        }
+
+        .marks-box h4 {
+            margin: 0;
+            font-weight: 700;
+            color: #0d6efd;
+        }
+
+        /* SEMESTER CARDS */
+        .sem-card {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 16px;
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .sem-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.10);
+            border-color: rgba(13, 110, 253, 0.2);
+        }
+
+        .sem-card h6 {
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .sem-marks {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0d6efd;
+        }
+
+        /* ACCENT LINE */
+        .accent-line {
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #0d6efd, #6f42c1);
+            border-radius: 10px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+            /* prevents navbar overlap */
+        }
+
+        /* NAV LINK BASE */
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        /* ACTIVE STATE */
+        .nav-link.active {
+            color: #0d6efd !important;
+            font-weight: 600;
+        }
+
+        /* UNDERLINE EFFECT (Apple style) */
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0%;
+            height: 2px;
+            background: linear-gradient(90deg, #0d6efd, #6f42c1);
+            transition: 0.3s ease;
+        }
+
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .edu-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        .edu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .edu-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: #fff;
+        }
+
+        .icon-blue {
+            background: #0d6efd;
+        }
+
+        .marks-box {
+            width: 180px;
+            padding: 15px;
+            border-radius: 10px;
+            background: #f8f9fa;
+            margin: 20px auto;
+        }
+
+        .sem-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+            transition: .3s;
+        }
+
+        .sem-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .sem-marks {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0d6efd;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: white;
+            color: #0d6efd;
+            border-radius: 50%;
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-to-top:hover {
+            background: #f1f1f1;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        section {
+            scroll-margin-top: 80px;
+        }
+
+        .navbar {
+            z-index: 9999;
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80" tabindex="0">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand logo" href="#home">
+                <span class="typing">Di</span>peeka
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar"
+                aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Achievements">Achievements</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero-section ">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Left Content -->
+                <div class="col-lg-6 hero-content" data-aos="fade-right">
+
+                    <h4>Hello, I'm</h4>
+
+                    <h1>Dipeeka <span>Salunkhe</span></h1>
+
+                    <h3>I am a <span id="typing"></span></h3>
+
+                    <p class="mt-4">
+                        Passionate Full Stack Developer with experience in designing,
+                        developing and deploying responsive web applications using
+                        Java, Spring Boot, MySQL, HTML, CSS, Bootstrap and JavaScript.
+                    </p>
+
+                    <div class="mt-4">
+                        <a href="#about" class="btn btn-primary me-3">About Me</a>
+
+                        <a href="img/Dipika Salunkhe - Resume.html" class="btn btn-outline-light" download>
+                            Download Resume
+                        </a>
+                    </div>
+
+                </div>
+                <!-- Right Image -->
+                <div class="col-lg-6 text-center" data-aos="fade-left">
+                    <img src="./img/img6.png" alt="Profile" class="img-fluid hero-image">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5 bg-light">
+
+        <div class="container">
+
+            <!-- TITLE -->
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">
+                    <i class="bi bi-mortarboard-fill text-primary me-2"></i>
+                    About Me
+                </h2>
+                <h2 class="fw-bold"></h2>
+                <p class="text-muted">
+                    Get to know more about me
+                </p>
+            </div>
+
+            <div class="row align-items-center g-5">
+
+                <!-- IMAGE -->
+                <div class="col-md-5 text-center" data-aos="fade-right">
+
+                    <div class="position-relative d-inline-block">
+
+                        <img src="img/di.png" alt="Profile" class="rounded-circle shadow-lg img-fluid"
+                            style="width: 220px; height: 220px; object-fit: cover;">
+
+                        <!-- Badge -->
+                        <span class="position-absolute bottom-0 end-0 bg-primary text-white px-2 py-1 rounded-circle">
+                            ✨
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CONTENT -->
+                <div class="col-md-7" data-aos="fade-left">
+
+                    <div class="card border-0 shadow-lg p-4">
+
+                        <h4 class="fw-bold text-primary mb-3">
+                            Hello! I'm Dipeeka 👋
+                        </h4>
+
+                        <p class="text-muted mb-3">
+                            I am Dipeeka Pramod Salunkhe Diploma Electronics & Telecommunication Engineering student
+                            passionate about web development,
+                            UI design, and modern technologies. I enjoy building responsive and user-friendly
+                            web applications.
+                        </p>
+
+                        <p class="text-muted mb-4">
+                            I am continuously improving my skills in full stack development and working on
+                            real-world projects to gain practical experience.
+                        </p>
+                        <p> <!-- Personal Information -->
+                        <div class="row mt-4">
+
+                            <div class="col-md-6 mb-3">
+                                <i class="bi bi-mortarboard-fill text-primary"></i>
+                                <strong> College:</strong> Shivaji Polytechnic College,Sangola
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <i class="bi bi-calendar-event-fill text-primary"></i>
+                                <strong> Year:</strong> Third Year Diploma
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <i class="bi bi-gift-fill text-primary"></i>
+                                <strong> Date of Birth:</strong> 19/02/2007
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <i class="bi bi-geo-alt-fill text-primary"></i>
+                                <strong> Location:</strong> Solapuer,Maharashtra
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <i class="bi bi-envelope-fill text-primary"></i>
+                                <strong> Email:</strong> dipeekapsalunkhe@gmail.com
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <i class="bi bi-telephone-fill text-primary"></i>
+                                <strong> Phone:</strong> +91 9730670147
+                            </div>
+
+                        </div>
+                        </p>
+                        <!-- SKILLS -->
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-primary px-3 py-2">HTML</span>
+                            <span class="badge bg-primary px-3 py-2">CSS</span>
+                            <span class="badge bg-primary px-3 py-2">Bootstrap</span>
+                            <span class="badge bg-primary px-3 py-2">JavaScript</span>
+                            <span class="badge bg-success px-3 py-2">Java</span>
+                            <span class="badge bg-success px-3 py-2">Python</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+   <!-- SKILLS -->
+<section id="skills" class="py-5 bg-light">
+    <div class="container">
+
+        <!-- Section Title -->
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold">
+                <i class="bi bi-stars text-primary me-2"></i>
+                My Skills
+            </h2>
+            <p class="text-muted">Technologies I use to build modern websites.</p>
+        </div>
+
+        <div class="row justify-content-center g-4">
+
+            <!-- Frontend Card -->
+            <div class="col-lg-6 col-md-6" data-aos="fade-up">
+                <div class="card border-0 shadow-lg rounded-4 p-4 h-100">
+
+                    <h4 class="text-primary mb-4">
+                        <i class="bi bi-display me-2"></i>Frontend
+                    </h4>
+
+                    <!-- HTML -->
+                    <div class="d-flex justify-content-between mb-1">
+                        <span><i class="bi bi-filetype-html text-danger me-2"></i>HTML</span>
+                        <strong>90%</strong>
+                    </div>
+                    <div class="progress rounded-pill mb-4" style="height:10px;">
+                        <div class="progress-bar bg-danger rounded-pill" style="width:90%;"></div>
+                    </div>
+
+                    <!-- CSS -->
+                    <div class="d-flex justify-content-between mb-1">
+                        <span><i class="bi bi-filetype-css text-primary me-2"></i>CSS</span>
+                        <strong>85%</strong>
+                    </div>
+                    <div class="progress rounded-pill mb-4" style="height:10px;">
+                        <div class="progress-bar bg-primary rounded-pill" style="width:85%;"></div>
+                    </div>
+
+                    <!-- Bootstrap -->
+                    <div class="d-flex justify-content-between mb-1">
+                        <span><i class="bi bi-bootstrap-fill text-success me-2"></i>Bootstrap</span>
+                        <strong>85%</strong>
+                    </div>
+                    <div class="progress rounded-pill mb-4" style="height:10px;">
+                        <div class="progress-bar bg-success rounded-pill" style="width:85%;"></div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="d-flex justify-content-between mb-1">
+                        <span><i class="bi bi-filetype-js text-warning me-2"></i>JavaScript</span>
+                        <strong>75%</strong>
+                    </div>
+                    <div class="progress rounded-pill" style="height:10px;">
+                        <div class="progress-bar bg-warning rounded-pill" style="width:75%;"></div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Drawing Card -->
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in">
+                <div class="card border-0 shadow-lg rounded-4 p-4 text-center h-100">
+
+                    <i class="bi bi-palette-fill text-danger mb-3" style="font-size:50px;"></i>
+
+                    <h4 class="fw-bold">Drawing</h4>
+
+                    <p class="text-muted">
+                        Sketching, Pencil Art & Creative Drawing
+                    </p>
+
+                    <div class="d-flex justify-content-between mb-1">
+                        <span>Drawing</span>
+                        <strong>90%</strong>
+                    </div>
+
+                    <div class="progress rounded-pill" style="height:10px;">
+                        <div class="progress-bar bg-danger rounded-pill"
+                             style="width:90%;">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="py-5 bg-light">
+        <div class="container">
+
+            <!-- TITLE -->
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">
+                    <i class="bi bi-book-half text-primary me-2"></i>
+                    Education
+                </h2>
+                <p class="text-muted">Academic background</p>
+            </div>
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-9">
+
+                    <!-- GRADIENT BORDER CARD -->
+                    <div class="edu-card p-1 rounded-4" data-aos="zoom-in">
+
+                        <div class="card border-0 shadow-lg rounded-4 p-4 inner-card">
+
+                            <div class="row align-items-center">
+
+
+                                <!-- ICON -->
+                                <div class="col-md-2 text-center mb-3 mb-md-0">
+
+                                    <div class="edu-icon">
+                                        <i class="bi bi-award-fill"></i>
+                                    </div>
+
+                                </div>
+
+                                <!-- CONTENT -->
+                                <div class="col-md-10">
+
+                                    <div class="d-flex justify-content-between flex-wrap">
+
+                                        <h4 class="fw-bold mb-2">
+                                            Diploma in Electronics & Telecommunication Engineering
+                                        </h4>
+
+                                        <span class="badge bg-primary">
+                                            2024 - 2027
+                                        </span>
+
+                                    </div>
+
+                                    <p class="mb-2 text-muted">
+                                        <i class="bi bi-buildings-fill text-primary me-1"></i>
+                                        Shivaji Polytechnic College,Sangola
+                                    </p>
+
+                                    <p class="mb-2 text-muted">
+                                        <i class="bi bi-geo-alt-fill text-danger me-1"></i>
+                                        Solapuer,Maharashtra
+                                    </p>
+
+                                    <p class="mb-2 text-muted">
+                                        <i class="bi bi-bar-chart-fill text-success me-1"></i>
+                                        Current Status:Third Year Student
+                                    </p>
+
+                                    <p class="mb-3">
+                                        Currently pursuing diploma with focus on programming,
+                                        electronics, web development, and software engineering fundamentals.
+                                    </p>
+
+                                    <!-- BADGES -->
+                                    <div class="d-flex flex-wrap gap-2">
+
+                                        <span class="badge bg-danger">
+                                            <i class="bi bi-code-slash"></i> Programming
+                                        </span>
+
+                                        <span class="badge bg-success">
+                                            <i class="bi bi-cpu-fill"></i> Electronics
+                                        </span>
+
+                                        <span class="badge bg-warning text-dark">
+                                            <i class="bi bi-globe"></i> Web Dev
+                                        </span>
+
+                                        <span class="badge bg-info text-dark">
+                                            <i class="bi bi-diagram-3-fill"></i> Networking
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container">
+
+            <!-- TITLE -->
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">
+                    <i class="bi bi-kanban-fill text-primary me-2"></i>
+                    My Projects
+                </h2>
+                <p class="text-muted">Some of my recent work</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card border-0 shadow-lg h-100 p-3 rounded-4 hover-up">
+                        <div class="card-body d-flex flex-column h-100">
+                            <div class="mb-3 bg-success bg-opacity-10 text-success rounded-3 d-flex align-items-center justify-content-center"
+                                style="width:50px;height:50px;">
+                                <i class="bi bi-calculator fs-4"></i>
+
+                            </div>
+                            <h5 class="fw-bold text-capitalize">Calculator</h5>
+                            <p class="text-muted small flex-grow-1">
+                                Responsive project built with HTML, CSS, Bootstrap and JS.
+                            </p>
+                        </div>
+                        <div class="text-center mt-auto">
+                            <a href="img/calculater..png" target="_blank" class="btn btn-outline-primary btn-sm">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card border-0 shadow-lg h-100 p-3 rounded-4 hover-up">
+                        <div class="card-body d-flex flex-column h-100">
+                            <div class="mb-3 bg-primary bg-opacity-10 text-primary rounded-3 d-flex align-items-center justify-content-center"
+                                style="width:50px;height:50px;">
+                                <i class="bi bi-box-arrow-in-right fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-capitalize">Login Form</h5>
+                            <p class="text-muted small flex-grow-1">
+                                Responsive project built with HTML, CSS, Bootstrap and JS.
+                            </p>
+                        </div>
+                        <div class="text-center mt-auto">
+                            <a href="img/login form..png" target="_blank" class="btn btn-outline-primary btn-sm">
+                                View
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-12 col-12">
+                    <div class="card border-0 shadow-lg h-100 p-3 rounded-4 hover-up">
+                        <div class="card-body d-flex flex-column h-100">
+                            <div class="mb-3 bg-danger bg-opacity-10 text-danger rounded-3 d-flex align-items-center justify-content-center"
+                                style="width:50px;height:50px;">
+                                <i class="bi bi-person-plus fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-capitalize">Registration Form</h5>
+                            <p class="text-muted small flex-grow-1">
+                                Responsive project built with HTML, CSS, Bootstrap and JS.
+                            </p>
+                        </div>
+                        <div class="text-center mt-auto">
+                            <a href="img/Screenshot 2026-06-25 021234.png" target="_blank"
+                                class="btn btn-outline-primary btn-sm">
+                                View
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- ACHIEVEMENTS -->
+    <section id="Achievements">
+        <div class="container">
+            <!-- Title -->
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold text-uppercase">
+                    <i class="bi bi-trophy-fill text-warning me-2 lg-light"> </i>
+                    Achievements
+                </h2>
+                <p class="text-muted small">
+                    Key academic performance highlights
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- SSC Card -->
+                <div class="col-md-6" data-aos="fade-up">
+                    <div class="edu-card text-center">
+
+                        <div class="edu-icon icon-blue mx-auto mb-3">
+                            <i class="bi bi-mortarboard-fill"></i>
+                        </div>
+
+                        <h5 class="fw-semibold">SSC (10th)</h5>
+
+                        <p class="text-muted small">
+                            Secondary School Certificate
+                        </p>
+
+                        <div class="marks-box mx-auto">
+                            <span>Overall Percentage</span>
+                            <h4 class="mb-0">80.80%</h4>
+                        </div>
+
+                        <small class="text-muted">
+                            School Name
+                        </small>
+
+                    </div>
+                </div>
+
+                <!-- Diploma Title -->
+                <div class="col-12 text-center mt-4" data-aos="fade-up">
+                    <h5 class="fw-bold">
+                        Diploma (Electronics & Telecommunication Engineering)
+                    </h5>
+                    <p class="text-muted small">
+                        Semester-wise Performance
+                    </p>
+                </div>
+
+                <!-- Semester Cards -->
+                <div class="col-lg-3 col-md-3 col-6" data-aos="fade-up">
+                    <div class="sem-card text-center">
+                        <h6>Semester 1</h6>
+                        <div class="sem-marks">81.18%</div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="sem-card text-center">
+                        <h6>Semester 2</h6>
+                        <div class="sem-marks">83.88%</div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="sem-card text-center">
+                        <h6>Semester 3</h6>
+                        <div class="sem-marks">79.18%</div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="sem-card text-center">
+                        <h6>Semester 4</h6>
+                        <div class="sem-marks">82.44%</div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- RESUME SECTION -->
+    <section id="resume" class="py-5 bg-light">
+        <div class="container text-center" data-aos="fade-up">
+
+            <!-- Section Title with Accent Line -->
+            <div class="mb-5 position-relative">
+
+                <h2 class="fw-bold text-dark text-uppercase tracking-wide mb-2">
+                    <i class="bi bi-file-earmark-person-fill text-primary me-2"></i>
+                    Resume
+                </h2>
+
+                <div class="mx-auto bg-primary rounded" style="width: 60px; height: 4px;"></div>
+            </div>
+
+            <!-- Premium Interactive Card -->
+            <div class="row justify-content-center">
+                <div class="col-md-7 col-lg-5">
+                    <div class="card border-0 shadow-lg p-4 p-md-5 rounded-4 bg-white hover-up transition-all">
+
+                        <!-- Decorative Icon Container -->
+                        <div class="icon-shape bg-primary bg-opacity-10 text-primary rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center"
+                            style="width: 80px; height: 80px;">
+                            <i class="fas fa-file-pdf fa-2x"></i>
+                        </div>
+
+                        <h4 class="fw-bold text-dark mb-2">Looking for my credentials?</h4>
+                        <p class="text-muted small mb-4 px-3">
+                            Grab a quick, printable copy of my professional journey, skills, and experience condensed
+                            into a sleek PDF.
+                        </p>
+
+                        <!-- Dual Call-to-Actions -->
+                        <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                            <!-- View Button -->
+                            <a href="img/Dipika Salunkhe - Resume.html" target="_blank"
+                                class="btn btn-outline-secondary px-4 py-2 rounded-pill fw-semibold transition-all">
+                                <i class="fas fa-eye me-2"></i> View
+                            </a>
+                            <!-- Download Button -->
+                            <a href="resume.pdf" download
+                                class="btn btn-primary px-4 py-2 rounded-pill fw-semibold shadow transition-all hover-glow">
+                                <i class="fas fa-cloud-download-alt me-2 animate-bounce"></i> Download CV
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="experience" class="py-5 bg-white">
+        <div class="container">
+
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2>
+                    <i class="bi bi-person-workspace text-primary me-2"></i> experience
+                </h2>
+                <div class="mx-auto bg-primary rounded mb-3" style="width: 50px; height: 4px;"></div>
+                <p class="text-muted small">My academic journey and professional exposure</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="position-relative ps-4 border-start border-2 border-primary" style="margin-left: 15px;">
+
+                        <div class="mb-5 position-relative timeline-item" data-aos="fade-left">
+                            <div class="position-absolute bg-primary rounded-circle border border-4 border-white"
+                                style="width: 20px; height: 20px; left: -31px; top: 5px; shadow-sm"></div>
+
+                            <div class="card border-0 shadow-lg p-4 rounded-4 bg-white hover-up transition-all">
+                                <div class="d-sm-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="fw-bold text-dark mb-1"> ITR Training (Present)</h5>
+                                    <span
+                                        class="badge rounded-pill bg-primary bg-opacity-10 text-primary px-3 py-1.5 small fw-semibold">
+                                        Jan 2026 - Present
+                                    </span>
+                                </div>
+
+                                <p class="text-muted small mb-0">
+                                    ITR Training (Present)
+
+                                    Currently undergoing ITR Training.
+                                    Learning C Programming, HTML, CSS, JavaScript, and Python.
+                                    Building a strong foundation in programming and web development.
+                                    Developing problem-solving, coding, and debugging skills through practical
+                                    exercises.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="mb-5 position-relative timeline-item" data-aos="fade-left" data-aos-delay="100">
+                            <div class="position-absolute bg-success rounded-circle border border-4 border-white"
+                                style="width: 20px; height: 20px; left: -31px; top: 5px; shadow-sm"></div>
+
+                            <div class="card border-0 shadow-lg p-4 rounded-4 bg-white hover-up transition-all">
+                                <div class="d-sm-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="fw-bold text-dark mb-1">Independent Web Developer</h5>
+                                    <span
+                                        class="badge rounded-pill bg-success bg-opacity-10 text-success px-3 py-1.5 small fw-semibold">
+                                        2025 - 2026
+                                    </span>
+                                </div>
+                                <h6 class="text-muted mb-3 fw-semibold"><i class="bi bi-person-workspace me-1"></i>
+                                    Freelance & Personal Ventures</h6>
+                                <p class="text-muted small mb-0">
+                                    Architected functional systems including an E-Commerce system and a comprehensive
+                                    Student Management dashboard. Gathered requirements, designed data logic with MySQL,
+                                    and managed deployment workflows.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="position-relative timeline-item" data-aos="fade-left" data-aos-delay="200">
+                            <div class="position-absolute bg-info rounded-circle border border-4 border-white"
+                                style="width: 20px; height: 20px; left: -31px; top: 5px; shadow-sm"> </div>
+
+                            <div class="card border-0 shadow-lg p-4 rounded-4 bg-white hover-up transition-all">
+                                <div class="d-sm-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="fw-bold text-dark mb-1"> c programming workshop</h5>
+                                    <span
+                                        class="badge rounded-pill bg-info bg-opacity-10 text-info px-3 py-1.5 small fw-semibold">
+                                        2024 - 2025
+                                    </span>
+                                </div>
+
+                                <p class="text-muted small mb-0">
+                                    C Programming workshop (3 Days): Completed a 3-day training covering C fundamentals,
+                                    control statements, loops, functions, arrays, strings, pointers, and basic
+                                    problem-solving through practical programming exercises.
+
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <!-- CONTACT FORM -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+
+            <!-- TITLE -->
+            <div class="text-center mb-5" data-aos="fade-up">
+
+                <h2 class="fw-bold section-title">
+                    <i class="bi bi-chat-dots-fill text-primary"></i>
+                    Contact Me
+                </h2>
+
+                <div class="title-border mx-auto"></div>
+
+                <p class="text-muted mt-3">
+                    <i class="bi bi-emoji-smile text-warning"></i>
+                    Have a project in mind? Let's connect!
+                </p>
+
+            </div>
+
+            <!-- FORM CARD -->
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+
+                    <div class="contact-card p-4 shadow-lg">
+
+                        <form>
+
+                            <!-- NAME -->
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-person-fill text-primary"></i>
+                                    Full Name
+                                </label>
+                                <input type="text" class="form-control custom-input" placeholder="Enter your full name"
+                                    required>
+                            </div>
+
+                            <!-- EMAIL -->
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-envelope-fill text-danger"></i>
+                                    Email Address
+                                </label>
+                                <input type="email" class="form-control custom-input" placeholder="Enter your email"
+                                    required>
+                            </div>
+
+                            <!-- MESSAGE -->
+                            <div class="mb-4">
+                                <label class="form-label">
+                                    <i class="bi bi-chat-left-text-fill text-success"></i>
+                                    Message
+                                </label>
+                                <textarea class="form-control custom-input" rows="5"
+                                    placeholder="Write your message here..." required></textarea>
+                            </div>
+
+
+
+                            <div class="mt-3">
+                                <label>Enter 4 + 3 = ?</label>
+                                <input type="text" class="form-control" placeholder="Answer">
+                            </div>
+
+                            <center>
+                                <button type="submit" class="btn btn-primary">
+                                    Send Message
+                                </button>
+
+                        </form>
+
+                        </center>
+                        </form>
+
+                        <!-- EXTRA CONTACT INFO ICONS -->
+                        <div class="text-center mt-4">
+
+                            <p class="mb-2">
+                                <i class="bi bi-telephone-fill text-success"></i>
+                                +91 XXXXX XXXXX
+                            </p>
+
+                            <p>
+                                <i class="bi bi-geo-alt-fill text-danger"></i>
+                                Maharashtra, India
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <footer class="text-white text-center py-4" style="background-color:#0d6efd;">
+        <p class="mb-0">© 2026 Dipeeka Salunkhe | All Rights Reserved</p>
+    </footer>
+
+
+
+
+
+
+    <button id="topBtn" title="Go to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        /* TYPING EFFECT */
+        const texts = [
+            "Full Stack Developer",
+            "Java Developer",
+            "Frontend Developer"
+        ];
+
+        let i = 0, j = 0, isDeleting = false;
+
+        function type() {
+            let current = texts[i];
+
+            document.getElementById("typing").textContent =
+                current.substring(0, j);
+
+            if (!isDeleting) {
+                j++;
+                if (j === current.length) {
+                    isDeleting = true;
+                    setTimeout(type, 1200);
+                    return;
+                }
+            } else {
+                j--;
+                if (j === 0) {
+                    isDeleting = false;
+                    i = (i + 1) % texts.length;
+                }
+            }
+
+            setTimeout(type, isDeleting ? 60 : 100);
+        }
+
+        type();
+    </script>
+    <script>
+        const topBtn = document.getElementById("topBtn");
+
+        // Show button when user scrolls down
+        window.onscroll = function () {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                topBtn.style.display = "block";
+            } else {
+                topBtn.style.display = "none";
+            }
+        };
+
+        // Scroll to top when clicked
+        topBtn.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const scrollSpy = new bootstrap.ScrollSpy(document.body, {
+                target: '#navbar',
+                offset: 80
+            });
+        });
+    </script>
+
+    <!-- WhatsApp Floating Button -->
+
+    <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp"> <i
+            class="bi bi-whatsapp"></i> </a>
+
+    <!-- Back To Top Button -->
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            AOS.init({
+                duration: 800,
+                once: true
+            });
+        });
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+            const navbar = document.getElementById("collapsibleNavbar");
+
+            navLinks.forEach(link => {
+
+                link.addEventListener("click", () => {
+
+                    if (window.innerWidth < 992) {
+
+                        const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbar);
+                        bsCollapse.hide();
+
+                    }
+
+                });
+
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>
